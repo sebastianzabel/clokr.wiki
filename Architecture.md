@@ -90,7 +90,7 @@ Clokr runs scheduled work **in-process** with `node-cron` — there is no extern
 | ------------------ | ------------ |
 | Monthly close      | Automatic Monatsabschluss: closes months, runs completeness checks, notifies managers about missing entries. |
 | Data retention     | Annual archival/soft-delete of records past the tenant's retention period (default 10 years). |
-| Phorest sync       | One-way import of shifts and a read-only appointment cache from Phorest (see [[Phorest-Integration]]). |
+| Phorest sync       | One-way import of shifts and a read-only appointment cache from Phorest (see [Phorest-Integration](Phorest-Integration)). |
 | Attendance checker | Periodic attendance/compliance checks. |
 
 ---

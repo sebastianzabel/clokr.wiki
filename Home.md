@@ -6,10 +6,10 @@
 
 | Sie sind … | Starten Sie hier |
 | --- | --- |
-| **Mitarbeiter:in** | [[Erste Schritte|Erste-Schritte]] → [[Zeiterfassung]] → [[Abwesenheiten]] |
-| **Teamleitung / Manager** | [[Genehmigungen]] → [[Team-Zeiten]] → [[Schichtplanung]] → [[Reports & Exporte|Reports-und-Exporte]] |
-| **Administrator:in** | [[Mitarbeiter verwalten|Mitarbeiter-verwalten]] → [[Arbeitszeitmodelle]] → [[Urlaubsverwaltung]] → [[Systemeinstellungen]] |
-| **Betreiber:in (Installation)** | [[Deployment]] (English) |
+| **Mitarbeiter:in** | [Erste Schritte](Erste-Schritte) → [Zeiterfassung](Zeiterfassung) → [Abwesenheiten](Abwesenheiten) |
+| **Teamleitung / Manager** | [Genehmigungen](Genehmigungen) → [Team-Zeiten](Team-Zeiten) → [Schichtplanung](Schichtplanung) → [Reports & Exporte](Reports-und-Exporte) |
+| **Administrator:in** | [Mitarbeiter verwalten](Mitarbeiter-verwalten) → [Arbeitszeitmodelle](Arbeitszeitmodelle) → [Urlaubsverwaltung](Urlaubsverwaltung) → [Systemeinstellungen](Systemeinstellungen) |
+| **Betreiber:in (Installation)** | [Deployment](Deployment) (English) |
 
 Die Übersichtsseiten [[Benutzerhandbuch]] und [[Admin-Handbuch]] ordnen jede Aufgabe der passenden Seite zu.
 
