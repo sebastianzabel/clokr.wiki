@@ -1,11 +1,34 @@
 ### Clokr Wiki
 
-**Anwender (DE)**
+[[Startseite|Home]]
+
+**Mitarbeitende**
 
 - [[Erste Schritte|Erste-Schritte]]
-- [[Benutzerhandbuch]]
-- [[Admin-Handbuch]]
+- [[Zeiterfassung]]
+- [[Abwesenheiten]]
+- [[Verfügbarkeit & Schichten|Verfuegbarkeit-und-Schichten]]
+
+**Manager**
+
+- [[Genehmigungen]]
+- [[Team-Zeiten]]
+- [[Schichtplanung]]
+- [[Reports & Exporte|Reports-und-Exporte]]
+
+**Administration**
+
+- [[Mitarbeiter verwalten|Mitarbeiter-verwalten]]
+- [[Arbeitszeitmodelle]]
+- [[Urlaubsverwaltung]]
+- [[Rollen & Rechte|Rollen-und-Rechte]]
+- [[Salons & Feiertage|Salons-und-Feiertage]]
+- [[Monatsabschluss]]
+- [[Systemeinstellungen]]
 - [[Phorest-Integration]]
+
+**Hintergrund**
+
 - [[Compliance|Compliance-und-Revisionssicherheit]]
 - [[FAQ]]
 
@@ -16,7 +39,3 @@
 - [[Database Migrations|Database-Migrations]]
 - [[Security & CVE|Security-and-CVE-Handling]]
 - [[Architecture]]
-
----
-
-[[Startseite|Home]]

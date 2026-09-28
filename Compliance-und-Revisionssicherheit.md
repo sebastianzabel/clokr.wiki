@@ -2,7 +2,7 @@
 
 Clokr ist als **revisionssichere** Zeiterfassung für den deutschen Rechtsraum konzipiert. Diese Seite fasst die implementierten gesetzlichen Prüfungen und Aufbewahrungsregeln zusammen.
 
-> **Disclaimer:** Diese Dokumentation beschreibt den implementierten Stand von Clokr (v1.9.2). Sie ersetzt keine rechtliche Beratung. Tenants sind selbst für die korrekte Konfiguration verantwortlich (Aufbewahrungsfristen, Bundesland, Arbeitszeitmodelle, Betriebsvereinbarungen).
+> **Disclaimer:** Diese Dokumentation beschreibt den implementierten Stand von Clokr (v1.12.0). Sie ersetzt keine rechtliche Beratung. Tenants sind selbst für die korrekte Konfiguration verantwortlich (Aufbewahrungsfristen, Bundesland je Salon, Arbeitszeitmodelle, Betriebsvereinbarungen).
 
 ## Revisionssicherheit (Grundprinzipien)
 
@@ -36,9 +36,9 @@ Optional kann pro Tenant **Auto-Break** aktiviert werden: Ist beim Ausstempeln k
 - **§ 3 Mindesturlaub:** `Arbeitstage/Woche × 4` (5-Tage-Woche = 20 Tage, 6-Tage-Woche = 24 Tage, 4-Tage-Woche = 16 Tage). Bei Teilzeit wird der Anspruch automatisch reduziert.
 - **§ 7 Abs. 3 Übertrag:** Urlaub muss im Kalenderjahr genommen werden. Übertrag ins Folgejahr nur mit dokumentiertem Grund (Krankheit, betriebliche Notwendigkeit). Verfall am **31. März** des Folgejahres (pro Tenant konfigurierbar).
 - **Langzeitkrankheit:** Übertrag bis zu 15 Monate (EuGH C-214/10 „KHS").
-- **Hinweispflicht (EuGH C-684/16):** Ohne dokumentierten Hinweis verfällt Urlaub gesetzlich **nicht**. Clokr versendet automatische Reminder (Oktober an Mitarbeitende, November Eskalation an Manager, Dezember finale Warnung) und protokolliert jeden Reminder.
+- **Hinweispflicht (EuGH C-684/16):** Ohne dokumentierten Hinweis verfällt Urlaub gesetzlich **nicht**. Clokr versendet automatische Reminder (ab einem konfigurierbaren Monat, spätestens Dezember, mit frei wählbaren Schwellwerten in Tagen vor Verfall) und protokolliert jeden Reminder.
 - **Cross-Year Booking:** Urlaub über den Jahreswechsel (z. B. 30.12.–5.1.) wird automatisch auf beide Jahre gesplittet und separat geprüft; eine Stornierung dreht beide Jahre zurück.
-- **§ 5 BUrlG (Juni-30-Regel):** Bei Austritt nach dem 30. Juni voller Jahresanspruch statt Zwölftelung.
+- **§ 5 Abs. 2 BUrlG (Austritt):** Bei Austritt nach dem 30. Juni voller Jahresanspruch statt Zwölftelung.
 
 ### Urlaub ↔ Zeiterfassung
 
@@ -49,7 +49,21 @@ Optional kann pro Tenant **Auto-Break** aktiviert werden: Ist beim Ausstempeln k
 | Stornierung angefragt    | ja, aber als **ungültig**     | Hinweis „Urlaubsstornierung ausstehend"; zählt nicht im Saldo             |
 | Storniert                | ja, Auto-Revalidierung        | zuvor ungültige Einträge werden automatisch gültig                        |
 
-Stornierungen erfordern das **Vier-Augen-Prinzip**: Bestätigung durch einen **anderen** Manager (Selbst-Genehmigung ist blockiert).
+Stornierungen erfordern das **Vier-Augen-Prinzip**: Bestätigung durch einen **anderen** Manager (Selbst-Genehmigung ist blockiert). Details zum Ablauf: **[[Genehmigungen]]**.
+
+## Feiertage
+
+Ein gesetzlicher Feiertag gilt an dem Ort, an dem an diesem Tag gearbeitet wurde (§ 2 EFZG). Das Bundesland ist daher am **Salon** hinterlegt, nicht am Mandanten – jeder Mandant erhält dafür automatisch mindestens einen Salon. Das Bundesland eines Salons lässt sich nur ändern, solange ihm noch keine Zeiteinträge zugeordnet sind; ein Umzug ist ein neuer Salon. Manuell angelegte Feiertage gehören ebenfalls zu einem Salon. Zur Konfiguration siehe **[[Salons und Feiertage|Salons-und-Feiertage]]**.
+
+## Vier-Augen-Prinzip
+
+Mehrere sicherheitsrelevante Aktionen sind in Clokr bewusst nicht durch eine einzelne Person allein möglich:
+
+- **Stornierung eines genehmigten Urlaubsantrags:** Weder Antragsteller noch der ursprüngliche Genehmiger dürfen die Stornierung selbst freigeben.
+- **Endgültiges Löschen eines Mitarbeiters** innerhalb der laufenden Aufbewahrungsfrist verlangt die Freigabe durch eine zweite, andere Administratorin bzw. einen zweiten Administrator (siehe „DSGVO" unten).
+- **Rollenzusammenstellung:** Enthält eine Rolle nach dem Speichern zugleich das Recht, eigene Zeiten zu ändern, und das Recht, Zeitnachträge anderer zu genehmigen, verlangt das Speichern eine ausdrückliche Bestätigung – sonst könnte dieselbe Rolle Arbeitszeiten sowohl erfassen als auch selbst freigeben.
+
+Details zu Rollen, Rechten und dem Aussperrschutz: **[[Rollen & Rechte|Rollen-und-Rechte]]**.
 
 ## DSGVO – Datenschutz & Anonymisierung
 
@@ -58,39 +72,43 @@ Stornierungen erfordern das **Vier-Augen-Prinzip**: Bestätigung durch einen **a
 Mitarbeiter werden **anonymisiert, nicht hart gelöscht**:
 
 | Feld                                            | Anonymisierung                            |
-| ----------------------------------------------- | ----------------------------------------- |
+| ----------------------------------------------- | ------------------------------------------ |
 | Vorname                                         | „Gelöscht"                                |
 | Nachname, Personalnummer                        | „GELÖSCHT-XXX"                            |
-| NFC-Karte, WiFi-MACs                            | entfernt                                  |
+| NFC-Karte                                       | entfernt                                  |
 | E-Mail                                          | anonymisiert                              |
 | Passwort, Login                                 | anonymisiert, deaktiviert                 |
+| Rolle                                           | auf Mitarbeiter zurückgesetzt              |
+| Rollenzuweisungen                                | alle entfernt, mit Protokolleintrag je Zuweisung |
 | Notizen (Zeiteinträge, Urlaub, Abwesenheiten)   | entfernt                                  |
-| Dokumente (Abwesenheiten)                       | entfernt (Datei aus Objektspeicher)       |
+| Dokumente (Abwesenheiten, § 9-Vorgänge)         | entfernt (Datei aus Objektspeicher)       |
 | Einladungen, OTP, Refresh-Tokens                | hart gelöscht (nicht aufbewahrungspflichtig) |
 | Audit-Log (Benutzerbezug)                       | anonymisiert, **nicht** gelöscht (Audit-Pflicht) |
 
 **Erhalten bleiben** (gesetzliche Aufbewahrungspflicht): Zeiteinträge, Urlaubsanträge, Abwesenheiten, Schichten, Überstundenkonto und Saldo-Snapshots.
 
-### Art. 6 – WiFi-Präsenz (Einwilligung)
+Die Aktion selbst heißt in der Oberfläche **Anonymisieren** (Reiter **Danger Zone** der Mitarbeiter-Detailseite). Erst nach Ablauf der Aufbewahrungsfrist lässt sich ein bereits anonymisierter Datensatz über **Endgültig löschen** vollständig entfernen; eine vorzeitige endgültige Löschung verlangt zusätzlich das oben beschriebene Vier-Augen-Prinzip. Details: **[[Mitarbeiter verwalten|Mitarbeiter-verwalten]]**.
 
-WiFi-basiertes Auto-Stempeln ist **opt-in** pro Mitarbeiter (Default aus). Der Einwilligungszeitpunkt wird als Beleg festgehalten (auch nach Widerruf). Mitarbeitende können jederzeit unter **Meine Geräte** widerrufen. Präsenz-Events ohne Zeiteintrag (unbekannte MAC, außerhalb Zeitfenster, keine Schicht, Opt-out) werden nach 90 Tagen automatisch gelöscht (Speicherbegrenzung, Art. 5 Abs. 1 lit. e).
+### Art. 6 – WLAN-Präsenz (Einwilligung)
+
+WLAN-basiertes Auto-Stempeln ist **opt-in** pro Mitarbeiter (Default aus). Der Einwilligungszeitpunkt wird als Beleg festgehalten (auch nach Widerruf). Mitarbeitende können jederzeit unter **Mein Profil → Meine Geräte** widerrufen. Präsenz-Events ohne Zeiteintrag (unbekannte MAC-Adresse, außerhalb Zeitfenster, keine Schicht, Opt-out) werden standardmäßig nach 90 Tagen automatisch gelöscht (Speicherbegrenzung, Art. 5 Abs. 1 lit. e DSGVO).
 
 ## Aufbewahrungsfristen (Deutschland)
 
 | Grundlage                            | Frist        | Norm                 |
-| ------------------------------------ | ------------ | -------------------- |
+| ------------------------------------ | ------------ | --------------------- |
 | Arbeitszeitnachweis                  | 2 Jahre      | § 16 Abs. 2 ArbZG    |
 | Lohnkonten                           | 6 Jahre      | § 41 EStG            |
 | Buchungsbelege (lohnsteuerrelevant)  | **10 Jahre** | § 147 AO / § 257 HGB |
 
-**Default in Clokr:** 10 Jahre (pro Tenant konfigurierbar, Minimum 2 Jahre).
+**In Clokr** wählen Sie unter **Admin → Audit & Log → Aufbewahrung** eine von vier festen Optionen: **10 Jahre (GoBD, Standard)**, **6 Jahre (§ 41 EStG Lohnkonten)**, **3 Jahre** oder **2 Jahre (Minimum § 16 ArbZG)**.
 
-- Die Aufbewahrung startet **am Ende des Kalenderjahres** der Erstellung.
-- Die Löschung erfolgt **nicht rollierend**, sondern jährlich zum Stichtag (z. B. am 1./2. Januar für Datensätze, deren Frist am 31.12. abgelaufen ist).
+- Die Frist startet **am Ende des Kalenderjahres** der Erstellung.
+- Nach Ablauf werden betroffene Zeiteinträge, Urlaubsanträge und Abwesenheiten **archiviert (Soft-Delete)** – nicht rollierend, sondern einmal jährlich zum Stichtag (Anfang Januar, für Datensätze, deren Frist am 31.12. abgelaufen ist). Aggregierte Salden (Monatsabschluss-Snapshots) bleiben davon unberührt; die Archivierung setzt voraus, dass für den betroffenen Zeitraum bereits ein Snapshot existiert.
 
 ## Phorest-Schichtimport & §615
 
-Aus Phorest importierte Schichten können den Roster-Soll um eine Vor-/Nachbereitungszeit erweitern (tenant-global, pro Mitarbeiter überschreibbar). Dieser gepaddete Roster fließt in den schichtbasierten Saldo (§ 615 Annahmeverzug) ein. Berufsschul-Abwesenheiten haben Vorrang vor kollidierenden Phorest-Schichten (die Schicht wird beim Import übersprungen). Der Import ist einseitig (Phorest führend); ein Rückschreiben nach Phorest findet nicht statt. Details siehe **[[Phorest-Integration]]**.
+Aus Phorest importierte Schichten können den Roster-Soll um eine Vor-/Nachbereitungszeit erweitern (tenant-global, pro Mitarbeiter überschreibbar). Dieser gepaddete Roster fließt in den schichtbasierten Saldo (§ 615 Annahmeverzug) ein. Berufsschul-Abwesenheiten haben Vorrang vor kollidierenden Phorest-Schichten (die Schicht wird beim Import übersprungen). Die Phorest-Kopplung gilt je Salon; der Import ist einseitig (Phorest führend), ein Rückschreiben nach Phorest findet nicht statt. Details siehe **[[Phorest-Integration]]**.
 
 ---
 
