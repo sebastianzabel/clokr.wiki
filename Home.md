@@ -25,4 +25,4 @@ Die Übersichtsseiten [[Benutzerhandbuch]] und [[Admin-Handbuch]] ordnen jede Au
 
 ---
 
-> **Stand:** Clokr 1.12.0 · Die Screenshots stammen aus einem Demo-System mit fiktiven Personen.
+> **Stand:** Clokr 1.13.0 · Die Screenshots stammen aus einem Demo-System mit fiktiven Personen.
