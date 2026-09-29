@@ -56,7 +56,7 @@ Das gewählte Modell bestimmt, wie das Arbeitszeitkonto das Soll berechnet:
 - **Fester Stundenplan**: Soll ergibt sich direkt aus den hinterlegten Tagesstunden.
 - **Gleitzeit**: Soll ergibt sich aus dem Wochenstunden-Soll, verteilt auf die hinterlegten Arbeitstage.
 - **Monatsstunden**: ohne gesetztes Stundenbudget kein Soll-Vergleich; mit Budget wird geprüft, ob Feiertage das Monats-Soll reduzieren sollen (Schalter unter **[[Systemeinstellungen]]**).
-- **Schichtplan**: das Soll ergibt sich aus den tatsächlich geplanten Schichten; Urlaub und Abwesenheiten reduzieren das Soll auf Basis der Wochentage, an denen laut Schichtplan gearbeitet worden wäre.
+- **Schichtplan**: das Soll ergibt sich aus den tatsächlich geplanten Schichten; Urlaub und Abwesenheiten reduzieren das Soll auf Basis der Wochentage, an denen laut Schichtplan gearbeitet worden wäre. Der **Urlaubsverbrauch** (wie viele Urlaubstage ein Antrag kostet) wird dagegen nach den vertraglichen Arbeitstagen pro Woche gezählt, nicht nach dem Schichtplan.
 
 Details zur Saldoberechnung und zum Monatsabschluss: **[[Monatsabschluss]]**.
 

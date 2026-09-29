@@ -70,7 +70,7 @@ Beide Arten benötigen die Genehmigung Ihrer Führungskraft.
 | **Stornierung beantragt** | Stornierung eines genehmigten Antrags läuft, wartet auf eine zweite Führungskraft |
 | **Zurückgezogen** | von Ihnen selbst zurückgezogen oder nach abgeschlossener Stornierung storniert (im Filter „Storniert" genannt) |
 
-Zusätzliche Hinweis-Badges können erscheinen, z. B. **Vorläufig** (Tage-Anzahl bei Schichtmodellen noch geschätzt, wird angepasst sobald der Schichtplan steht) oder **Angepasst: +N Tag(e)** nach einer solchen Korrektur.
+Bei Schichtmodellen werden Urlaubstage nach den vertraglichen Arbeitstagen pro Woche gezählt – unabhängig davon, ob der Tag im Schichtplan steht. Bei älteren Anträgen kann noch der Hinweis **Vorläufig** oder **Angepasst: +N Tag(e)** erscheinen; neue Anträge erhalten ihn nicht mehr.
 
 ## Antrag zurückziehen / Stornierung beantragen
 

@@ -86,7 +86,7 @@ Unter **Schicht-Konflikte** finden Sie zwei Listen:
 
 ## Schichten, Soll und Urlaubstage
 
-Bei **SHIFT_BASED**-Mitarbeitenden bestimmt ausschließlich der tatsächliche Schichtplan – nicht ein festes Wochenraster – wie viel Soll-Zeit für einen Tag gilt und wie viele Tage ein Urlaubsantrag verbraucht. Wurde für einen Zeitraum zu wenig geplant, entsteht dem Mitarbeiter daraus **kein** Minus-Saldo (§ 615 BGB, Annahmeverzug) – das Planungsrisiko liegt beim Betrieb. Details zur Saldo-Berechnung: **[[Arbeitszeitmodelle]]**.
+Bei **SHIFT_BASED**-Mitarbeitenden bestimmt der tatsächliche Schichtplan – nicht ein festes Wochenraster – wie viel Soll-Zeit für einen Tag gilt. **Wie viele Urlaubstage ein Antrag verbraucht, richtet sich dagegen nach dem Vertrag** (vertragliche Arbeitstage pro Woche) und nicht nach dem Schichtplan: Ein Urlaubstag kostet einen Tag, auch wenn er in Phorest bewusst nicht geplant oder die Schicht gelöscht wurde, damit die Person nicht buchbar ist. Die Reihenfolge von Urlaubsantrag und Planung spielt dabei keine Rolle. Wurde für einen Zeitraum zu wenig geplant, entsteht dem Mitarbeiter daraus **kein** Minus-Saldo (§ 615 BGB, Annahmeverzug) – das Planungsrisiko liegt beim Betrieb. Details zur Saldo-Berechnung: **[[Arbeitszeitmodelle]]**.
 
 ## Phorest-Hinweis
 
