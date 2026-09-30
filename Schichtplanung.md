@@ -92,6 +92,16 @@ Bei **SHIFT_BASED**-Mitarbeitenden bestimmt der tatsächliche Schichtplan – ni
 
 Ein manueller Sync-Button erscheint auf dieser Seite **nicht** – Phorest-Schichten werden automatisch importiert und erscheinen als reguläre Schichten im Raster; beim Löschen einer Schicht mit gebuchten Kundenterminen warnt Clokr vorab. Konfiguration und manueller Sync laufen ausschließlich über **[[Phorest-Integration]]** (Admin-only).
 
+## Urlaub und Schichtplanung – empfohlener Ablauf
+
+Urlaub wird im Salon meist lange im Voraus genehmigt (z. B. im Oktober/November für das ganze Folgejahr), der Schichtplan steht dagegen nur einige Wochen bis Monate im Voraus. Deshalb gilt:
+
+1. **Zuerst in Clokr prüfen**, welcher Urlaub in der zu planenden Woche genehmigt ist (**Team → Team-Kalender** oder **Team-Anträge**).
+2. **Dann in Phorest um den Urlaub herum planen.** An genehmigten Urlaubstagen wird die Person nicht eingeplant.
+3. **Urlaub verringert die Arbeitstage der Woche:** Bei einem Vertrag mit 5 Arbeitstagen pro Woche und 2 Urlaubstagen sind in dieser Woche nur noch **3 Arbeitstage** einzuplanen. Auf welche Wochentage diese fallen (Mo–Sa), entscheidet die Planung.
+
+Genehmigter Urlaub ist verbindlich; er wird nicht durch die spätere Planung verschoben oder „aufgebraucht“. Wie viele Urlaubstage ein Antrag kostet, richtet sich nach dem Vertrag, nicht nach dem Plan (siehe **[[Abwesenheiten]]**).
+
 ## Siehe auch
 
 - **[[Verfuegbarkeit-und-Schichten]]** – Grundlagen zu Schichten und Verfügbarkeit aus Mitarbeitersicht

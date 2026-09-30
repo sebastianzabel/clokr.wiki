@@ -95,6 +95,15 @@ Die **Kalender**-Ansicht auf der Seite **Abwesenheiten** zeigt nicht nur Ihre ei
 
 Für Tage mit **genehmigtem** Urlaub (oder Mutterschutz/Elternzeit) lässt sich **kein** neuer Zeiteintrag anlegen bzw. keine Stempelung durchführen – Clokr zeigt die Meldung „§ 8 BUrlG: An diesem Tag ist Urlaub genehmigt. Bitte zuerst stornieren." Möchten Sie an einem genehmigten Urlaubstag doch arbeiten, müssen Sie zuerst die Stornierung des Urlaubs beantragen (siehe oben).
 
+## Urlaub bei Schichtplan – was beantragen?
+
+Bei Mitarbeitenden mit Schichtplan steht der Plan oft erst fest, wenn der Urlaub längst beantragt ist. Daher:
+
+- **Beantragen Sie alle Tage, die frei sein sollen** – auch den Samstag, wenn Sie z. B. ein langes Wochenende möchten. Ein nicht beantragter Tag kann später eingeplant werden.
+- **Eine ganze Woche Urlaub** kostet höchstens so viele Tage, wie Ihr Vertrag Arbeitstage pro Woche vorsieht (z. B. 5). Sonntage und gesetzliche Feiertage kosten keinen Urlaubstag.
+- **Einzelne Tage**, an denen Sie laut Ihrer üblichen Planung ohnehin frei hätten, müssen Sie nicht beantragen – beantragen Sie nur die Tage, an denen Sie sonst arbeiten würden.
+- **Krank im Urlaub:** Reichen Sie die Arbeitsunfähigkeitsbescheinigung ein; Ihr Manager schreibt die betroffenen Tage über **Antrag korrigieren** wieder gut (§ 9 BUrlG).
+
 ## Siehe auch
 
 - **[[Zeiterfassung]]** – Zusammenspiel von Urlaub und Zeiteinträgen im Detail
