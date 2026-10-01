@@ -23,6 +23,44 @@ Im Abschnitt **Urlaubsübertrag & Mindesturlaub (§ 7 BUrlG)** auf dem Reiter **
 <!-- SCREENSHOT file=images/urlaubsverwaltung-01-standards.png role=admin url=/admin/vacation show="Reiter 'Standards' von Urlaubsverwaltung mit den Abschnitten 'Arbeitszeit & Überstunden' und darunter 'Urlaubsanspruch' (Jahresurlaub, Resturlaub verfällt am); der Abschnitt 'Urlaubsübertrag & Mindesturlaub' liegt auf dem Reiter 'Anträge & Krankheit', nicht hier" -->
 ![Einstellungen für Jahresurlaub und Verfall](images/urlaubsverwaltung-01-standards.png)
 
+## Urlaubstage pro Mitarbeiter und gesetzlicher Mindesturlaub
+
+Zusätzlich zum betriebsweiten Standard (**Jahresurlaub (Basis 5-Tage-Woche)**, siehe oben) lässt sich für jede Person ein eigener Basiswert hinterlegen – **„Urlaubstage pro Jahr (5-Tage-Woche)"** auf dem Reiter **Stammdaten** der Mitarbeiter-Detailansicht bzw. beim Anlegen (siehe **[[Mitarbeiter verwalten|Mitarbeiter-verwalten]]**). Bleibt das Feld leer, gilt der aktuelle Mandanten-Standard; ein eingetragener Wert gilt unabhängig von späteren Änderungen des Mandanten-Standards weiter.
+
+Dieser Basiswert bezieht sich immer auf eine **5-Tage-Woche** und wird für Personen mit abweichender Vertragstage-Zahl automatisch umgerechnet, z. B. ergeben 20 Tage Basis bei einer 4-Tage-Woche 16 Urlaubstage.
+
+### "Urlaubstage Azubis" – Mandantenwert für Auszubildende
+
+Auf dem Reiter **Standards** von Urlaubsverwaltung steht neben „Jahresurlaub (Basis 5-Tage-Woche)" der Wert **„Urlaubstage Azubis (Basis 5-Tage-Woche)"**. Er muss mindestens 20 Tage betragen (§ 3 BUrlG bei einer 5-Tage-Woche) und dient ausschließlich als **Vorschlag**: Beim Anlegen einer/eines Auszubildenden wird er in das Feld „Urlaubstage pro Jahr" übernommen, lässt sich dort aber jederzeit überschreiben. Für bereits angelegte Auszubildende ändert eine spätere Anpassung dieses Mandantenwerts nichts automatisch – die Prüfung und ggf. Korrektur bestehender Urlaubsansprüche ist Gegenstand eines Folge-Tickets.
+
+### Gesetzlicher Mindesturlaub (§ 19 JArbSchG / § 3 BUrlG)
+
+Unabhängig vom Basiswert unterschreitet der tatsächliche Urlaubsanspruch nie den gesetzlichen Mindesturlaub. Für Jugendliche gilt der gestaffelte Mindesturlaub nach § 19 JArbSchG, für Erwachsene der Mindesturlaub von 24 Werktagen nach § 3 BUrlG. Maßgeblich ist das Alter **am 1. Januar** des jeweiligen Jahres (wer am 1.1. Geburtstag hat, zählt an diesem Tag bereits als ein Jahr älter; wer am 2.1. Geburtstag hat, noch nicht) – das Alter wird dadurch jedes Jahr neu bewertet.
+
+| Alter am 1.1. | Werktage (6-Tage-Woche) | 5-Tage-Woche | 4-Tage-Woche |
+| --- | --- | --- | --- |
+| noch nicht 16 | 30 | 25 | 20 |
+| noch nicht 17 | 27 | 22,5 | 18 |
+| noch nicht 18 | 25 | 20,83 | 16,67 |
+| ab 18 | 24 | 20 | 16 |
+
+Ist bei einer/einem Auszubildenden kein Geburtsdatum hinterlegt, kann dieser gestaffelte Mindesturlaub nicht geprüft werden – Clokr geht in diesem Fall vom Erwachsenen-Mindesturlaub (24 Werktage) aus und zeigt zusätzlich den Hinweis „Geburtsdatum fehlt – Mindesturlaub nach JArbSchG kann nicht geprüft werden" (siehe **[[Mitarbeiter verwalten|Mitarbeiter-verwalten]]**).
+
+Der Urlaubsanspruch ergibt sich also immer als das **Maximum** aus dem (ggf. auf die Vertragstage umgerechneten) persönlichen Basiswert und dem gesetzlichen Mindesturlaub des jeweiligen Jahres.
+
+### Wartezeit im Eintrittsjahr (§ 4 / § 5 Abs. 1 a BUrlG)
+
+Im Eintrittsjahr hängt die anteilige Berechnung vom Eintrittsdatum ab:
+
+- Eintritt **bis einschließlich 01.07.**: die sechsmonatige Wartezeit nach § 4 BUrlG endet noch innerhalb desselben Jahres – es gilt der **volle** Jahresanspruch, ohne Kürzung.
+- Eintritt **ab dem 02.07.**: die Wartezeit endet erst im Folgejahr – der Jahresanspruch wird anteilig nach den im Eintrittsjahr verbleibenden Monaten gekürzt. Beispiel: 20 Tage Jahresanspruch, Eintritt am 01.10. → 5 Tage im Eintrittsjahr.
+
+### Anzeige auf dem Reiter "Urlaub"
+
+Der Reiter **Urlaub** in der Mitarbeiter-Detailansicht zeigt bei der Pflege des Urlaubskontos sowohl den vom Server berechneten **regulären Anspruch** als auch den **gesetzlichen Mindestanspruch** des jeweiligen Jahres zur Orientierung an. Ein eingetragener Wert unterhalb des gesetzlichen Mindestanspruchs wird beim Speichern abgelehnt – es sei denn, der Wert bleibt gegenüber dem bisher gespeicherten unverändert (damit lassen sich auch ältere Datensätze, die unterhalb des heutigen Mindestanspruchs liegen, weiterhin bearbeiten, etwa um nur den Übertrag anzupassen).
+
+> **Hinweis:** Bereits bestehende Urlaubsansprüche werden durch diese Regeln nicht automatisch neu berechnet oder korrigiert – das betrifft ausschließlich neu angelegte bzw. künftige Urlaubsjahre. Eine Prüfung und ggf. Korrektur des Bestands ist Gegenstand eines Folge-Tickets.
+
 ## Urlaubsanträge: Vorlaufzeit und Halbtage
 
 Auf dem Reiter **Anträge & Krankheit** im Abschnitt **Urlaubsanträge**:

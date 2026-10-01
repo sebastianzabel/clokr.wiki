@@ -11,11 +11,13 @@ Diese Seite richtet sich an Administratorinnen und Administratoren: Mitarbeiter 
 3. **Mitarbeiter-Nr.** und **Eintrittsdatum** angeben
 4. **Rolle** wählen: **Mitarbeiter**, **Manager** oder **Administrator**. Details zu den Rollen: **[[Rollen & Rechte|Rollen-und-Rechte]]**
 5. Im Abschnitt **Personalstruktur** die **Personalkategorie** wählen (Vollzeit, Teilzeit, Minijob, Auszubildende:r, Aushilfe, Werkstudent:in, Praktikant:in) – **Schicht-Gewicht** und **Aufsichtspflichtig** werden dabei mit sinnvollen Standardwerten vorbelegt und lassen sich bei Bedarf manuell überschreiben (mit **Auf Standard zurück** wieder zurücksetzen)
-6. Im Abschnitt **Arbeitszeitmodell** das passende Modell wählen und die zugehörigen Werte (Wochenstunden, Stunden/Monat oder Kernarbeitszeit) eintragen. Details zu allen vier Modellen: **[[Arbeitszeitmodelle]]**
-7. Zugangsart festlegen:
+6. Optional ein **Geburtsdatum** eintragen – bei der Personalkategorie Auszubildende:r wird damit zusätzlich geprüft, ob der im nächsten Schritt eingetragene Urlaubswert den gesetzlichen Mindesturlaub nach § 19 JArbSchG erreicht (siehe **[[Urlaubsverwaltung]]**). Bleibt das Geburtsdatum bei einer/einem Auszubildenden leer, erscheint der Hinweis **„Geburtsdatum fehlt – Mindesturlaub nach JArbSchG kann nicht geprüft werden"**; das Anlegen wird dadurch nicht blockiert.
+7. Im Feld **Urlaubstage pro Jahr (5-Tage-Woche)** ist bereits ein Wert vorbelegt: bei der Personalkategorie Auszubildende:r der Mandantenwert „Urlaubstage Azubis", sonst der Mandantenwert „Jahresurlaub" (beide auf dem Reiter **Standards** von Urlaubsverwaltung gepflegt, siehe **[[Urlaubsverwaltung]]**). Ist bereits ein Geburtsdatum eingetragen, hebt sich der Vorschlag automatisch auf den gesetzlichen Mindesturlaub an, falls dieser höher liegt. Der Wert lässt sich jederzeit manuell überschreiben; bleibt das Feld leer, gilt dauerhaft der jeweils aktuelle Mandanten-Standard. Ein eingetragener Wert unterhalb des gesetzlichen Mindesturlaubs wird beim Speichern abgelehnt.
+8. Im Abschnitt **Arbeitszeitmodell** das passende Modell wählen und die zugehörigen Werte (Wochenstunden, Stunden/Monat oder Kernarbeitszeit) eintragen. Details zu allen vier Modellen: **[[Arbeitszeitmodelle]]**
+9. Zugangsart festlegen:
    - Standard: Die Person erhält eine **Einladungsmail** mit Aktivierungslink und vergibt ihr Passwort selbst
    - Alternativ die Checkbox **Passwort direkt setzen (statt Einladungsmail)** aktivieren und ein Passwort (mindestens 8 Zeichen) eintragen – die Person kann sich dann sofort anmelden, ohne Einladungslink
-8. Auf **Mitarbeiter anlegen** klicken
+10. Auf **Mitarbeiter anlegen** klicken
 
 > Ein neuer Mitarbeiter erhält automatisch ein Arbeitszeitmodell gültig ab dem Eintrittsdatum; ein Vertragswechsel später ist nur zum 1. eines Monats möglich (siehe **[[Arbeitszeitmodelle]]**). Solange es nur einen aktiven Salon im Mandanten gibt, wird dieser dem neuen Mitarbeiter automatisch als Stammsalon zugeordnet – das Anlage-Formular zeigt dafür kein eigenes Feld. Gibt es **mehrere** aktive Salons, lehnt Clokr das Anlegen mit der Meldung „Bei mehreren aktiven Salons ist die Angabe des Stammsalons erforderlich.“ ab; da das Formular dafür (noch) kein Auswahlfeld bietet, wenden Sie sich in diesem Fall an den Support (siehe **[[Salons und Feiertage|Salons-und-Feiertage]]**).
 
@@ -34,9 +36,12 @@ Klicken Sie in der Liste auf eine Person, um zur Detailansicht zu gelangen. Die 
 
 Auf dem Reiter **Stammdaten** finden Sie zusätzlich:
 
-- **Geburtsdatum (optional)** – bei Auszubildenden unter 18 Jahren werden daraus automatisch die JArbSchG-§9-Pausenempfehlungen (30 / 60 Min.) vorgeschlagen
+- **Geburtsdatum (optional)** – bei Auszubildenden unter 18 Jahren werden daraus automatisch die JArbSchG-§9-Pausenempfehlungen (30 / 60 Min.) vorgeschlagen; bei fehlendem Geburtsdatum einer/eines Auszubildenden erscheint hier ebenfalls der Hinweis **„Geburtsdatum fehlt – Mindesturlaub nach JArbSchG kann nicht geprüft werden"**
+- **Urlaubstage pro Jahr (5-Tage-Woche)** – der persönliche Urlaubs-Basiswert; ist das Feld leer, zeigt ein Platzhalter **„Mandanten-Standard (N)"** den aktuell geltenden Wert an. Ein eingetragener Wert unterhalb des gesetzlichen Mindesturlaubs wird beim Speichern abgelehnt, es sei denn, der Wert bleibt unverändert (so lassen sich ältere Datensätze weiterhin bearbeiten). Eine Änderung wirkt sich nur auf künftige, noch nicht angelegte Urlaubsjahre aus – ein bereits für das laufende Jahr berechneter Anspruch wird dadurch nicht rückwirkend verändert (eine Korrektur des laufenden Jahres erfolgt über den Reiter **Urlaub**, siehe **[[Urlaubsverwaltung]]**)
 - **Austrittsdatum (optional)** – ist es gesetzt, wird der Jahresurlaub anteilig nach § 5 Abs. 2 BUrlG berechnet
 - Für Administratoren zusätzlich der Schalter **Keine Zeiterfassungs-Pflicht (§ 18 ArbZG)** für Inhaber, Geschäftsführung und leitende Angestellte – der Urlaubsanspruch nach BUrlG bleibt davon unberührt
+
+In der Mitarbeiterliste wird eine/ein Auszubildende:r ohne hinterlegtes Geburtsdatum zusätzlich mit einem Hinweis-Chip gekennzeichnet, damit sie beim Abgleich mit dem gesetzlichen Mindesturlaub nicht übersehen wird.
 
 Änderungen speichern Sie pro Abschnitt über den jeweiligen **Speichern**-Button.
 
