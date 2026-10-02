@@ -104,6 +104,22 @@ Bei Mitarbeitenden mit Schichtplan steht der Plan oft erst fest, wenn der Urlaub
 - **Einzelne Tage**, an denen Sie laut Ihrer üblichen Planung ohnehin frei hätten, müssen Sie nicht beantragen – beantragen Sie nur die Tage, an denen Sie sonst arbeiten würden.
 - **Krank im Urlaub:** Reichen Sie die Arbeitsunfähigkeitsbescheinigung ein; Ihr Manager schreibt die betroffenen Tage über **Antrag korrigieren** wieder gut (§ 9 BUrlG).
 
+### Wie werden Urlaubstage bei Schichtplan gezählt?
+
+- **Eine volle Woche** (Montag bis Sonntag beantragt) kostet immer die vertraglichen Arbeitstage
+  pro Woche – unabhängig davon, ob für Sie **Übliche Arbeitstage** hinterlegt sind.
+- **Eine angebrochene Woche** (z. B. nur Montag bis Mittwoch) zählt entweder nach Ihren
+  hinterlegten **Übliche Arbeitstage** (falls vorhanden) oder, ohne diese Angabe, nach den
+  beantragten Tagen bis zur vertraglichen Obergrenze.
+- **Mehrere Anträge in derselben Kalenderwoche** werden zusammen gerechnet, nicht einzeln: Stellen
+  Sie z. B. zuerst einen Antrag für Montag bis Mittwoch (3 Tage bei einem 4-Tage-Vertrag) und
+  später einen weiteren für Donnerstag bis Samstag derselben Woche, kostet der zweite Antrag nur
+  noch den fehlenden 1 Tag – zusammen 3 + 1 = 4, nicht 3 + 3 = 6. Die Vorschau im Antragsformular
+  zeigt Ihnen bereits beim Anlegen, wie viele Tage ein Antrag tatsächlich kosten wird.
+- **Bereits genehmigte Anträge bleiben unverändert**, auch wenn Sie danach einen früheren Antrag
+  derselben Woche zurückziehen oder er abgelehnt wird – es findet keine stillschweigende
+  Neuberechnung statt.
+
 ## Siehe auch
 
 - **[[Zeiterfassung]]** – Zusammenspiel von Urlaub und Zeiteinträgen im Detail

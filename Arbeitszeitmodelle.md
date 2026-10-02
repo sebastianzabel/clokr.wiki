@@ -30,6 +30,15 @@ Für flexible Beschäftigte wie Minijobber wird ein monatliches Stundenbudget hi
 
 Der Schichtplan ist führend: Das Wochenstunden-Soll wird als Gesamtstunden erfasst, welche konkreten Wochentage gearbeitet werden, ergibt sich aus der Schichtplanung, nicht aus einem festen Tagesraster. Zusätzlich zur Wochenstundenzahl tragen Sie die **vertragliche Anzahl Arbeitstage pro Woche** ein (Feld **Arbeitstage/Woche**, 1–7 Tage) – dieses Feld bestimmt nur die Anzahl, welche Wochentage das konkret sind, legt allein der Schichtplan fest. Details zur Schichtplanung: **[[Schichtplanung]]**.
 
+Optional können Sie zusätzlich die **Übliche Arbeitstage** hinterlegen (Mitarbeiter → Arbeitszeit,
+auch schon beim Anlegen des Mitarbeiters) – ein Häkchen pro Wochentag, an dem diese Person
+normalerweise arbeitet. Diese Angabe ist freiwillig und wirkt sich NUR auf eine **angebrochene**
+Urlaubswoche aus: Eine volle Urlaubswoche kostet immer die vertraglichen Arbeitstage, egal was
+hinterlegt ist. Beispiel: Bei einem 4-Tage-Vertrag mit üblichen Arbeitstagen Dienstag bis Freitag
+kostet ein Urlaubsantrag für Montag bis Mittwoch nur 2 Tage (Dienstag und Mittwoch zählen, Montag
+nicht, da an diesem Tag ohnehin nicht gearbeitet wird). Ohne Angabe gilt weiterhin die bisherige
+Regel (die beantragten Tage zählen bis zur vertraglichen Obergrenze).
+
 <!-- SCREENSHOT file=images/arbeitszeitmodelle-01-typenwahl.png role=admin url=/admin/employees show="Reiter 'Arbeitszeit' in der Mitarbeiter-Detailansicht mit der Auswahl der vier Arbeitszeitmodelle (Fester Stundenplan aktiv) und dem darunterliegenden Tagesraster Mo-So mit Stundenwerten sowie dem Feld 'Gültig ab'" -->
 ![Auswahl des Arbeitszeitmodells mit Tagesraster](images/arbeitszeitmodelle-01-typenwahl.png)
 
