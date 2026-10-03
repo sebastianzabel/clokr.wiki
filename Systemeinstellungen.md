@@ -31,7 +31,6 @@ Unter **Allgemein** (`/admin/system`) sind die mandantenweiten Einstellungen in 
 
 ### Reiter Arbeitszeit
 
-- **Feiertage kürzen Monatsstunden-Soll** – bei aktiviertem Schalter reduzieren Feiertage auf Arbeitstagen das Monats-Soll von Monatsstunden-Mitarbeitern (Formel: Budget ÷ (Arbeitstage − Feiertage auf Arbeitstagen))
 - **Rückwirkende Einträge** – Feld **Selbstbearbeitungsfenster (Tage)**: legt fest, wie viele Tage rückwirkend Mitarbeiter ihre eigenen Zeiteinträge noch selbst bearbeiten dürfen (Standard 10 Tage). Ältere Einträge müssen als Zeitnachtrag beantragt werden.
 - Abschnitt **Berufsschule — Zeitgutschrift** für die Zeitgutschrift bei Berufsschultagen
 

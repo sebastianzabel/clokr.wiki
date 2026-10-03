@@ -24,7 +24,7 @@ Leer gelassen ergibt sich reine Gleitzeit ohne Kernzeit. Zusätzlich werden die 
 
 ### Monatsstunden (Minijob)
 
-Für flexible Beschäftigte wie Minijobber wird ein monatliches Stundenbudget hinterlegt (**Stunden/Monat**, optional). Bleibt das Feld leer, findet reine Zeiterfassung ohne Soll-Vergleich statt. Bei diesem Modell gibt es kein Tages-Soll. Ob Feiertage das Monats-Soll verkleinern, steuert ein eigener, tenantweiter Schalter (siehe unten).
+Für flexible Beschäftigte wie Minijobber wird ein monatliches Stunden-Soll hinterlegt (**Stunden/Monat**, optional). Bleibt das Feld leer, findet reine Zeiterfassung ohne Soll-Vergleich statt. Bei diesem Modell gibt es kein Tages-Soll. Das Stunden/Monat-Soll ist geschuldet: Urlaub, Krankheit, angeordnete Abwesenheiten und Feiertage, die auf einen vereinbarten Arbeitstag fallen, mindern es um Stunden/Monat ÷ Anzahl der Arbeitstage des Monats (ein halber Tag mindert um die Hälfte); ein Feiertag an einem freien Tag mindert nichts. Arbeitstage sind die beim Mitarbeiter hinterlegten Arbeitstage, sonst der Firmenstandard, sonst Mo–Fr. Bereits abgeschlossene Monate bleiben unverändert.
 
 ### Schichtplan
 
@@ -64,7 +64,7 @@ Das gewählte Modell bestimmt, wie das Arbeitszeitkonto das Soll berechnet:
 
 - **Fester Stundenplan**: Soll ergibt sich direkt aus den hinterlegten Tagesstunden.
 - **Gleitzeit**: Soll ergibt sich aus dem Wochenstunden-Soll, verteilt auf die hinterlegten Arbeitstage.
-- **Monatsstunden**: ohne gesetztes Stundenbudget kein Soll-Vergleich; mit Budget wird geprüft, ob Feiertage das Monats-Soll reduzieren sollen (Schalter unter **[[Systemeinstellungen]]**).
+- **Monatsstunden**: ohne gesetztes Stunden-Soll kein Soll-Vergleich; mit gesetztem Soll mindern Urlaub, Krankheit, angeordnete Abwesenheiten und Feiertage an Arbeitstagen es anteilig.
 - **Schichtplan**: das Soll ergibt sich aus den tatsächlich geplanten Schichten; Urlaub und Abwesenheiten reduzieren das Soll auf Basis der Wochentage, an denen laut Schichtplan gearbeitet worden wäre. Der **Urlaubsverbrauch** (wie viele Urlaubstage ein Antrag kostet) wird dagegen nach den vertraglichen Arbeitstagen pro Woche gezählt, nicht nach dem Schichtplan.
 
 Details zur Saldoberechnung und zum Monatsabschluss: **[[Monatsabschluss]]**.
